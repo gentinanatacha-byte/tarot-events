@@ -67,7 +67,7 @@ Personne n'est sollicité. Je ne vais chercher personne, je ne circule pas entre
 
 **« Et les invités plus âgés ? »** Ce sont souvent eux qui restent le plus longtemps. Le Tarot de Marseille a une histoire de plusieurs siècles, et ça se sent à la table.
 
-**« Combien de personnes sur la soirée ? »** Comptez douze à quinze sur deux heures avec des tirages courts. Si vous avez cent cinquante invités, tout le monde ne passera pas — et ce n'est pas le but. L'animation est une possibilité offerte, pas un passage obligé. Le calcul complet, format par format, est détaillé dans l'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/).
+**« Combien de personnes sur la soirée ? »** Comptez **cinq à dix minutes minimum par personne**, selon le format du tirage, et rapportez-le à la durée prévue. Si vous avez cent cinquante invités, tout le monde ne passera pas — et ce n'est pas le but. L'animation est une possibilité offerte, pas un passage obligé. Le détail, format par format, est dans l'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/).
 
 {% include img.html name="vin-honneur-03" alt="Table d'animation installée en retrait dans un jardin pendant un vin d'honneur" sizes="100vw" %}
 

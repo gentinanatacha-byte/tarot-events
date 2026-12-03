@@ -43,7 +43,7 @@ C'est une règle de métier, pas une précaution commerciale. Quelqu'un qui ne l
 
 Beaucoup moins qu'on ne l'imagine. Un coin un peu à l'écart, une table, deux chaises, une lumière douce. Pas de scène, pas de sonorisation, pas de technique.
 
-Le point qui mérite réflexion, en revanche, c'est **le rythme**. Sur deux heures, à cinq ou dix minutes par personne, comptez entre douze et vingt-quatre invités. Au-delà, soit vous allongez la durée, soit certains repartiront frustrés — et une frustration vaut moins qu'une absence d'animation.
+Le point qui mérite réflexion, en revanche, c'est **le rythme**. Comptez **cinq à dix minutes minimum par personne**, selon que le tirage est court ou approfondi, et rapportez-le à la durée prévue : vous verrez vite combien d'invités passeront réellement. Au-delà, soit vous allongez la durée, soit certains repartiront frustrés — et une frustration vaut moins qu'une absence d'animation.
 
 C'est la première question à poser à un prestataire : combien de personnes, sur combien de temps. S'il ne vous la pose pas lui-même, c'est mauvais signe.
 
