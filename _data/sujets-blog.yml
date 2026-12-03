@@ -13,10 +13,31 @@
 # Statuts : a_ecrire · ecrit · pause
 # ───────────────────────────────────────────────────────────────
 
+- slug: quest-ce-quun-tarologue
+  titre: "Tarologue : qui c'est, ce que ça fait, et quand en consulter un·e"
+  requetes:
+    - "tarologue"
+    - "consulter un tarologue"
+    - "différence tarologue voyant"
+    - "tarologue suisse"
+  angle: >
+    Sujet remonté par Search Console le 03.12.2026 : « tarologue » et
+    « consulter un tarologue » totalisent le premier volume d'impressions du
+    site suisse, et aucune page n'est écrite dessus. Le mot est cherché seul,
+    sans ville : c'est une recherche de définition, pas encore d'achat.
+    Répondre d'abord à la question du métier (ce qu'un·e tarologue fait et ne
+    fait pas, la différence avec voyant·e et médium), puis amener
+    naturellement vers l'animation d'événements et la consultation à
+    distance. Ne pas gendrer la clientèle au féminin par défaut.
+  statut: a_ecrire
+
 - slug: animation-soiree-entreprise-fin-annee
   titre: "Quelle animation pour une soirée d'entreprise de fin d'année ?"
   requetes:
     - "animation soirée entreprise Genève"
+    - "soirée entreprise originale"
+    - "soirées d'entreprise"
+    - "événement entreprise Genève"
     - "idée animation fête de fin d'année entreprise"
     - "animation originale soirée d'entreprise Lausanne"
   angle: >
