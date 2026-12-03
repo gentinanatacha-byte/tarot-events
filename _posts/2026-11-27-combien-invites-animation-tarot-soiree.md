@@ -71,6 +71,8 @@ Avec ces trois éléments, n'importe quel prestataire sérieux doit pouvoir vous
 
 Pour savoir ce que recouvre le tarif une fois le dimensionnement fait, l'article sur [le budget d'une animation d'événement](/blog/budget-animation-evenement-suisse/) détaille les facteurs qui font le prix.
 
+Le dimensionnement n'est pas le même selon l'occasion : [en mariage](/blog/animation-mariage-arc-lemanique/), les invités viennent par vagues pendant le vin d'honneur ; [en soirée d'entreprise](/blog/animer-soiree-entreprise-geneve/), le programme impose son rythme. Les formules sont sur la page [Événementiel](/evenementiel/).
+
 ---
 
 *Vous organisez une soirée entre Genève, Nyon, Morges ou Lausanne ? Dites-moi le nombre d'invités, la durée souhaitée et le format, et je vous réponds sous 24 heures en vous indiquant combien de personnes pourront réellement être reçues.*

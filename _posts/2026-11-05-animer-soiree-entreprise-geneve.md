@@ -55,6 +55,8 @@ Non, et c'est très bien ainsi. Certains viendront par curiosité, d'autres par 
 
 C'est d'ailleurs ce qui la rend confortable : contrairement à une animation collective, elle ne force personne à participer devant les autres.
 
+Pour compléter : [ce qu'une animation de tarot apporte réellement à une entreprise](/blog/tarot-en-entreprise-ce-que-ca-apporte/), [combien de personnes vous pourrez recevoir](/blog/combien-invites-animation-tarot-soiree/), et [ce que tout cela coûte](/blog/budget-animation-evenement-suisse/).
+
 ---
 
 *Vous organisez une soirée à Genève, Nyon, Morges ou Lausanne ? Dites-moi le contexte, la date et le nombre d'invités, et je vous réponds sous 24 heures avec une proposition adaptée.*

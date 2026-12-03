@@ -77,6 +77,8 @@ Mon conseil, après plusieurs mariages : **placez l'animation sur le vin d'honne
 
 Si votre budget le permet, une seconde séquence en fin de soirée prolonge l'effet pour ceux qui ne dansent pas. Pour savoir ce que représente une heure supplémentaire, l'article sur [le budget d'une animation](/blog/budget-animation-evenement-suisse/) donne les repères.
 
+Et si une partie de vos invités risque de hausser un sourcil, [c'est l'objection la plus fréquente et elle se traite bien](/blog/invites-sceptiques-animation-tarot/). Le détail des formules mariage se trouve sur la page [Entreprises & mariages](/entreprises-mariages/).
+
 ---
 
 *Vous vous mariez entre Genève et Lausanne ? Donnez-moi la date, le lieu et le nombre d'invités, et je vous envoie une proposition sous 24 heures.*

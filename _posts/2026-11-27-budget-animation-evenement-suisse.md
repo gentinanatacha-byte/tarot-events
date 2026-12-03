@@ -75,6 +75,8 @@ Avant de comparer deux devis, posez ces trois questions. Les réponses en disent
 
 **« Qu'est-ce qui n'est pas inclus ? »** C'est la question la plus utile de la liste, et celle qu'on oublie toujours de poser.
 
+Selon le type d'événement, le raisonnement change un peu : voyez [l'animation d'une soirée d'entreprise](/blog/animer-soiree-entreprise-geneve/) ou [celle d'un mariage](/blog/animation-mariage-arc-lemanique/). Les formules sont détaillées sur la page [Événementiel](/evenementiel/).
+
 ---
 
 *Vous préparez un événement entre Genève et Lausanne ? Donnez-moi la date, le lieu, la durée souhaitée et le nombre d'invités : je vous réponds sous 24 heures avec une proposition chiffrée, tout compris.*
