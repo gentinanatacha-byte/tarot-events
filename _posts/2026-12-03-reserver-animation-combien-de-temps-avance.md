@@ -2,7 +2,7 @@
 title: "Combien de temps à l'avance faut-il réserver une animation ?"
 chapo: "Trois mois pour une soirée d'entreprise ordinaire, neuf à douze pour un mariage d'été, et beaucoup plus tôt que vous ne le pensez pour un samedi de décembre. Voici les délais réels, par type d'événement."
 seo_title: "Quand réserver une animation d'événement ? Les délais réels"
-meta_desc: "Mariage, soirée d'entreprise, séminaire : combien de temps à l'avance réserver une animation sur l'arc lémanique, dans quel ordre réserver, et ce qu'il reste quand on s'y prend tard."
+meta_desc: "Mariage, soirée d'entreprise, séminaire : combien de temps à l'avance réserver une animation sur l'arc lémanique, et ce qu'il reste quand on s'y prend tard."
 date: 2026-12-03
 lang: fr
 illustration: "reservation-agenda"
