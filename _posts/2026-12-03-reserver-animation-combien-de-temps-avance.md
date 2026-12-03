@@ -49,9 +49,11 @@ C'est la catégorie la plus souple, et celle où les organisateurs se font le pl
 
 Pour un événement d'entreprise classique, les agences événementielles raisonnent surtout en fonction de la taille : deux à trois mois pour moins de cinquante personnes, trois à six mois de cinquante à cent cinquante, six à douze mois au-delà ou dès qu'il y a des nuitées. Ces fourchettes concernent le lieu, qui est toujours la contrainte la plus forte.
 
-Pour l'animation seule, **trois à quatre mois sont confortables** hors décembre. Cela laisse le temps de dimensionner, et c'est là le vrai enjeu : le nombre de personnes reçues dépend de la durée et du format de tirage, pas du nombre d'invités présents. Sur deux heures, comptez douze à quinze personnes en tirage court et sept à dix en format long — le calcul complet est dans l'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/).
+Pour l'animation seule, **trois à quatre mois sont confortables** hors décembre. Cela laisse le temps de dimensionner, et c'est là le vrai enjeu : le nombre de personnes reçues dépend de la durée de présence et du format de tirage, pas du nombre d'invités présents.
 
-Ce calcul, fait trois mois avant, vous laisse le choix entre allonger la durée et ajuster le format. Fait trois semaines avant, il ne vous laisse plus que le constat.
+La base est simple : **comptez cinq à dix minutes minimum par personne**, selon que le tirage est court ou approfondi, et rapportez-le à la durée de l'animation. Vous verrez immédiatement si le compte y est, et l'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/) revient sur ce que cela implique le soir venu.
+
+Posée trois mois avant, cette question vous laisse le choix entre allonger la durée et ajuster le format. Posée trois semaines avant, elle ne vous laisse plus que le constat.
 
 ## Les périodes creuses, et pourquoi elles méritent un vrai regard
 
