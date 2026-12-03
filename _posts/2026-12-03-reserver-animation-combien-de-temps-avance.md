@@ -51,7 +51,7 @@ Pour un événement d'entreprise classique, les agences événementielles raison
 
 Pour l'animation seule, **trois à quatre mois sont confortables** hors décembre. Cela laisse le temps de dimensionner, et c'est là le vrai enjeu : le nombre de personnes reçues dépend de la durée de présence et du format de tirage, pas du nombre d'invités présents.
 
-La base est simple : **comptez cinq à dix minutes minimum par personne**, selon que le tirage est court ou approfondi, et rapportez-le à la durée de l'animation. Vous verrez immédiatement si le compte y est, et l'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/) revient sur ce que cela implique le soir venu.
+La base est simple : **comptez cinq à dix minutes minimum par personne**, selon que le tirage est court ou approfondi, et rapportez-le à la durée de l'animation. L'article sur [le nombre d'invités qu'on peut recevoir en une soirée](/blog/combien-invites-animation-tarot-soiree/) revient sur ce que cela implique le soir venu.
 
 Posée trois mois avant, cette question vous laisse le choix entre allonger la durée et ajuster le format. Posée trois semaines avant, elle ne vous laisse plus que le constat.
 
@@ -75,7 +75,7 @@ Cela arrive, et aucune volonté n'y change rien. Trois leviers restent ouverts.
 
 **Raccourcir et accepter le format court.** Deux heures en tirage court reste une vraie animation, et c'est celle qui reçoit le plus de monde.
 
-Ce qui ne marche pas, c'est d'attendre en espérant un désistement. Demandez franchement ce qui reste : un prestataire sérieux vous le dira en une phrase.
+Ce qui ne marche pas, c'est d'attendre un désistement. Demandez franchement ce qui reste : un prestataire sérieux vous le dira en une phrase.
 
 ## Réserver, concrètement
 
@@ -83,7 +83,7 @@ Quatre informations suffisent à savoir si une date est libre et ce qu'elle coû
 
 Une animation de tarot démarre chez moi à **650 CHF les deux heures, tout compris**, déplacement inclus sur l'arc lémanique — Genève, Nyon, Morges, Lausanne. Mes prestations ne sont pas soumises à la TVA.
 
-[À COMPLÉTER : acceptes-tu de poser une option sur une date sans engagement ferme, et pour combien de temps ? C'est la question qui vient juste après « est-ce libre ? », et y répondre ici éviterait un aller-retour par mail.]
+Et pour la question qui vient juste après « est-ce libre ? » : **je pose une option gratuite sur une date pendant une quinzaine de jours**, le temps que vous fassiez valider la date ou le budget en interne. Sans engagement de votre part.
 
 Dernier point, valable pour n'importe quel prestataire : **réserver tôt ne sert à rien si vous réservez le mauvais format.** Le temps gagné d'avance, passez-le à poser les questions de dimensionnement — et si vous vous demandez comment vos invités accueilleront l'idée, l'article sur [les invités sceptiques](/blog/invites-sceptiques-animation-tarot/) y répond.
 
