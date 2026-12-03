@@ -25,7 +25,16 @@
     des gens qui ne se choisissent pas, une hiérarchie présente, et un
     programme déjà chargé. Expliquer pourquoi le flux continu s'y prête
     mieux qu'un spectacle. Lier l'article sur les invités sceptiques.
-  statut: a_ecrire
+  note: >
+    Mis en pause le 03.12.2026 : risque de cannibalisation avec
+    « animer-soiree-entreprise-geneve », déjà en ligne, qui vise la même
+    requête principale (« animation soirée entreprise Genève »), annonce
+    « soirée de fin d'année » dans sa meta_desc et traite déjà la hiérarchie,
+    le flux continu et les gens qui ne se choisissent pas. À trancher par
+    Natacha : soit enrichir l'article existant, soit redéfinir un angle
+    vraiment distinct (p. ex. le calendrier et le budget d'une soirée de
+    fin d'année, sans redire les critères d'animation).
+  statut: pause
 
 - slug: reserver-animation-combien-de-temps-avance
   titre: "Combien de temps à l'avance faut-il réserver une animation ?"
@@ -39,7 +48,7 @@
     accessibles et que la première quinzaine de décembre est saturée :
     développer, par type d'événement et par saison. Utile et honnête,
     même pour qui réserve ailleurs.
-  statut: a_ecrire
+  statut: ecrit
 
 - slug: animation-seminaire-entreprise-pause
   titre: "Séminaire d'entreprise : que faire du creux de l'après-midi ?"

@@ -25,7 +25,7 @@ Conséquence pratique : si vous hésitez entre deux et trois heures, l'heure sup
 
 Un samedi soir de décembre ne se réserve pas comme un mardi après-midi de février. La saison des fêtes d'entreprise concentre l'essentiel de la demande sur six semaines, et les prestataires sérieux y sont complets tôt.
 
-Si votre date est souple, **novembre et janvier sont nettement plus accessibles** que la première quinzaine de décembre. Et si votre date ne l'est pas, réservez tôt : le prix d'une réservation faite quatre mois à l'avance n'est pas celui d'une réservation faite trois semaines avant, pour la simple raison qu'il reste alors peu de créneaux.
+Si votre date est souple, **novembre et janvier sont nettement plus accessibles** que la première quinzaine de décembre. Et si votre date ne l'est pas, réservez tôt : le prix d'une réservation faite quatre mois à l'avance n'est pas celui d'une réservation faite trois semaines avant, pour la simple raison qu'il reste alors peu de créneaux. Les délais à viser, type d'événement par type d'événement, sont détaillés dans l'article sur [le moment où réserver une animation](/blog/reserver-animation-combien-de-temps-avance/).
 
 ## 3. Le nombre d'invités
 
