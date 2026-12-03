@@ -59,6 +59,8 @@ Concrètement : mes tarifs et mes durées sont affichés, je ne relance jamais p
 
 Vous pouvez vérifier les trois premiers points sur ce site en deux minutes. Les trois autres, vous les constaterez — ou pas — en consultation. C'est à cela que sert une première séance courte.
 
+Ces repères valent plus encore à distance, où l'on a besoin de savoir à qui l'on s'adresse : j'ai détaillé [comment se déroule une consultation à distance](/blog/consultation-tarot-a-distance-suisse/). Et si vous voulez savoir qui écrit ces lignes, [la page à propos](/a-propos/) le dit sans détour.
+
 ---
 
 *Si vous n'avez jamais consulté, la [lecture écrite](/consultations/) est le format que je recommande pour commencer : une question, une réponse détaillée sous 48 heures, et un texte que vous gardez.*

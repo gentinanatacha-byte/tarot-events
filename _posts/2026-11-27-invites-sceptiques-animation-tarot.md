@@ -77,6 +77,8 @@ Le scepticisme de vos invités n'est pas un obstacle : c'est une donnée neutre,
 
 Si vous hésitez encore, le plus simple reste de me décrire votre soirée — type d'événement, nombre d'invités, ambiance générale. Je vous dirai honnêtement si je pense que ça fonctionnera, y compris quand la réponse est non.
 
+Pour aller plus loin : [ce qu'une animation de tarot apporte à une entreprise](/blog/tarot-en-entreprise-ce-que-ca-apporte/), et [les repères qui distinguent une lecture sérieuse](/blog/reconnaitre-une-lecture-de-tarot-serieuse/) — c'est précisément ce qui rassure un public réticent. Les formules sont sur la page [Événementiel](/evenementiel/).
+
 ---
 
 *Vous organisez un événement entre Genève et Lausanne ? Donnez-moi la date, le lieu et le profil de vos invités : je vous réponds sous 24 heures, et je vous le dis si le format ne convient pas.*

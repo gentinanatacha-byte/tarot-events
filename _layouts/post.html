@@ -2,6 +2,40 @@
 layout: default
 ---
 {% assign L = site.data.i18n[page.lang] %}
+
+{%- comment -%}
+  Données structurées de l'article. Google et les IA s'en servent pour
+  savoir qu'il s'agit d'un article, de quand il date et de qui l'écrit.
+  Sans ce bloc, un article n'est qu'une page parmi d'autres.
+{%- endcomment -%}
+{%- assign img_post = page.illustration | default: "natacha-animation" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | strip_html | truncate: 110 | jsonify }},
+  "description": {{ page.meta_desc | default: page.chapo | strip_html | jsonify }},
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "inLanguage": "{{ page.lang | default: site.lang }}",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ page.url | absolute_url }}" },
+  "url": "{{ page.url | absolute_url }}",
+  "image": "{{ '/assets/images/' | append: img_post | append: '-1000.webp' | absolute_url }}",
+  "author": {
+    "@type": "Person",
+    "name": "Natacha Laure",
+    "jobTitle": "Tarologue",
+    "url": "{{ '/a-propos/' | absolute_url }}"
+  },
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": {{ site.title | jsonify }},
+    "url": "{{ site.url }}",
+    "areaServed": "Arc lémanique"
+  }
+}
+</script>
+
 <article>
 {%- if page.illustration %}
   <div class="post-media">

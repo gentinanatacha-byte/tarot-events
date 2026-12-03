@@ -49,6 +49,8 @@ De Genève à Lausanne, j'interviens en animation sur des soirées d'entreprise,
 
 Toujours au Tarot de Marseille. Toujours avec la même règle que dans la pièce du fond.
 
+Si vous ne m'avez jamais consultée, deux lectures peuvent aider avant de vous décider : [comment reconnaître une lecture de tarot sérieuse](/blog/reconnaitre-une-lecture-de-tarot-serieuse/), et [comment se déroule une consultation à distance](/blog/consultation-tarot-a-distance-suisse/).
+
 ---
 
-*Pour un événement, la page [Événementiel](/evenementiel/) détaille les formules. Pour une consultation, c'est [par ici](/consultations/).*
+*Pour un événement, la page [Événementiel](/evenementiel/) détaille les formules. Pour une consultation, c'est [par ici](/consultations/). Et si c'est apprendre qui vous tente, il y a les [cours de tarot](/cours-de-tarot/).*

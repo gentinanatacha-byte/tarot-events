@@ -61,6 +61,8 @@ C'est la question qu'on n'ose pas poser. À distance, vous payez quelqu'un que v
 
 Deux repères simples, valables pour n'importe quel praticien : **un tarif affiché publiquement** et **une durée annoncée**. Qui refuse de donner l'un des deux avant la séance vous dit quelque chose d'important sur sa façon de travailler.
 
+Avant de choisir un praticien ou une praticienne, à distance plus encore qu'en face à face, [les repères qui distinguent une lecture sérieuse](/blog/reconnaitre-une-lecture-de-tarot-serieuse/) vous éviteront de perdre du temps et de l'argent. Et si vous préférez apprendre à lire vous-même plutôt que de consulter, ce sont les [cours de tarot](/cours-de-tarot/).
+
 ---
 
 *Mes formules et mes tarifs sont sur la page [Consultations](/consultations/). Si vous hésitez sur le format, écrivez-moi et je vous dirai franchement lequel convient à votre situation — y compris si c'est le moins cher.*
