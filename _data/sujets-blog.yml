@@ -1,0 +1,121 @@
+# ───────────────────────────────────────────────────────────────
+# PILE DE SUJETS — blog tarot-events.ch
+#
+# L'automatisation hebdomadaire prend le PREMIER sujet dont le statut
+# vaut "a_ecrire", rédige l'article, puis passe ce statut à "ecrit"
+# dans la même pull request.
+#
+# Cible : les personnes qui ORGANISENT un événement sur l'arc lémanique
+# (Genève, Nyon, Morges, Lausanne) — pas les curieux du tarot. Chaque
+# sujet doit répondre à une question d'organisateur·ice, jamais à une
+# question de consultant·e.
+#
+# Statuts : a_ecrire · ecrit · pause
+# ───────────────────────────────────────────────────────────────
+
+- slug: animation-soiree-entreprise-fin-annee
+  titre: "Quelle animation pour une soirée d'entreprise de fin d'année ?"
+  requetes:
+    - "animation soirée entreprise Genève"
+    - "idée animation fête de fin d'année entreprise"
+    - "animation originale soirée d'entreprise Lausanne"
+  angle: >
+    La requête la plus lourde du secteur, et la saison est maintenant.
+    Angle : les trois contraintes propres à la soirée d'entreprise —
+    des gens qui ne se choisissent pas, une hiérarchie présente, et un
+    programme déjà chargé. Expliquer pourquoi le flux continu s'y prête
+    mieux qu'un spectacle. Lier l'article sur les invités sceptiques.
+  statut: a_ecrire
+
+- slug: reserver-animation-combien-de-temps-avance
+  titre: "Combien de temps à l'avance faut-il réserver une animation ?"
+  requetes:
+    - "réserver animation événement délai"
+    - "quand réserver un prestataire pour une soirée d'entreprise"
+    - "délai réservation animation mariage Suisse"
+  angle: >
+    Question pratique à fort volume et jamais traitée sérieusement.
+    L'article sur le budget dit déjà que novembre et janvier sont plus
+    accessibles et que la première quinzaine de décembre est saturée :
+    développer, par type d'événement et par saison. Utile et honnête,
+    même pour qui réserve ailleurs.
+  statut: a_ecrire
+
+- slug: animation-seminaire-entreprise-pause
+  titre: "Séminaire d'entreprise : que faire du creux de l'après-midi ?"
+  requetes:
+    - "animation séminaire entreprise Suisse romande"
+    - "pause séminaire idée animation"
+    - "team building alternatif séminaire"
+  angle: >
+    Transpose au séminaire le raisonnement des « trois creux » de l'article
+    mariage. Le creux de 15 h est connu de tout organisateur. Préciser ce
+    qui distingue un séminaire d'une soirée : programme cadencé, donc les
+    créneaux annoncés fonctionnent ici alors qu'ils échouent en soirée libre.
+  statut: a_ecrire
+
+- slug: animation-evjf-geneve-lausanne
+  titre: "Une animation de tarot pour un EVJF : bonne ou mauvaise idée ?"
+  requetes:
+    - "animation EVJF Genève"
+    - "idée EVJF original Lausanne"
+    - "activité enterrement vie de jeune fille Suisse romande"
+  angle: >
+    Public restreint, très demandeur, et qui cherche activement en ligne.
+    Répondre honnêtement, y compris sur les cas où ça ne convient pas
+    (groupe très alcoolisé, format trop court). Attention au cadrage :
+    ne pas genrer au féminin par défaut malgré l'intitulé de la requête.
+  statut: a_ecrire
+
+- slug: animation-exterieur-ce-quil-faut-prevoir
+  titre: "Animation en extérieur : ce qu'il faut prévoir avant de dire oui"
+  requetes:
+    - "animation événement extérieur jardin"
+    - "prestataire animation plein air conditions"
+    - "soirée extérieure que prévoir prestataire"
+  angle: >
+    L'article sur le budget mentionne « un événement en extérieur sans
+    solution de repli » comme contrainte à faire figurer au devis :
+    développer. Vent, lumière qui tombe, table stable, solution de repli.
+    Concret, vérifiable, et peu de concurrence sur ce sujet.
+  statut: a_ecrire
+
+- slug: animation-bilingue-public-international
+  titre: "Une animation pour un public international : comment ça se passe ?"
+  requetes:
+    - "animation bilingue événement Genève"
+    - "prestataire événementiel anglais français Genève"
+    - "animation séminaire international Suisse"
+  angle: >
+    Genève est une place internationale : requête à faible volume mais à
+    très forte valeur. L'article sur les invités sceptiques évoque déjà
+    les équipes très internationales et la dimension culturelle : reprendre
+    ce fil et le traiter à fond.
+  manque: "Natacha anime-t-elle en anglais ? Réponse indispensable avant d'écrire."
+  statut: a_ecrire
+
+- slug: lieux-reception-accueillir-animation
+  titre: "Ce qu'un lieu de réception doit savoir avant d'accueillir une animation de tarot"
+  requetes:
+    - "lieu réception animation prestataire besoins"
+    - "que fournir à un prestataire d'animation"
+    - "organisation lieu événement prestataire externe"
+  angle: >
+    Cible les lieux et les wedding planners plutôt que les particuliers —
+    donc des prescripteurs qui réservent plusieurs fois par an. Table,
+    deux chaises, éclairage, un coin à l'écart du bruit : l'article sur
+    le budget le dit en trois lignes, il y a un article entier à en tirer.
+  statut: a_ecrire
+
+- slug: erreurs-qui-plombent-soiree-entreprise
+  titre: "Les erreurs qui plombent une soirée d'entreprise"
+  requetes:
+    - "erreurs organisation soirée entreprise"
+    - "rater une soirée d'entreprise"
+    - "conseils organisation événement entreprise"
+  angle: >
+    Article de notoriété plus que de conversion : utile même à qui ne
+    réservera jamais, donc partageable et citable. Puiser dans ce qui est
+    déjà écrit — deux animations simultanées qui se volent les invités,
+    le micro utilisé deux fois, personne pour tenir la liste.
+  statut: a_ecrire
