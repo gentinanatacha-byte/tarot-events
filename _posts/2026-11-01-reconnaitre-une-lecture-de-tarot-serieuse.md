@@ -13,6 +13,8 @@ C'est la peur la plus répandue, et elle est saine : **tomber sur quelqu'un qui 
 
 Je vais vous donner les repères que j'utiliserais moi-même si je devais consulter quelqu'un que je ne connais pas. Certains vous surprendront, et deux d'entre eux disqualifient immédiatement.
 
+Si vous vous demandez d'abord ce que recouvre exactement le mot — et pourquoi aucun titre ne le protège —, l'article [qu'est-ce qu'un·e tarologue](/blog/quest-ce-quun-tarologue/) pose les bases avant celui-ci.
+
 ## 1. Le tarif est affiché, et la durée aussi
 
 C'est le repère le plus simple et le plus efficace. Un praticien sérieux annonce publiquement combien coûte une consultation et combien de temps elle dure.
