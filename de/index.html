@@ -5,7 +5,7 @@ ref: accueil
 permalink: /de/
 title: "Tarot-Animation für Ihre Anlässe"
 seo_title: "Tarot-Animation für Events — Genf & Genferseeregion | Natacha Laure"
-meta_desc: "Tarot-Animation für Firmenanlässe, Hochzeiten und private Feste, von Genf bis Lausanne. Ab CHF 650 für zwei Stunden. Beratungen auch auf Distanz."
+meta_desc: "Tarot-Animation für Firmenanlässe, Hochzeiten und private Feste, von Genf bis Lausanne. Ab CHF [[evenement_des]] für zwei Stunden. Beratungen auch auf Distanz."
 image: /assets/images/natacha-animation-1200.webp
 ---
 
@@ -20,7 +20,7 @@ image: /assets/images/natacha-animation-1200.webp
     <ul class="badges">
       <li>In Genf geboren</li>
       <li>Anfahrt inbegriffen von Genf bis Lausanne</li>
-      <li>Ab CHF 650 für zwei Stunden</li>
+      <li>Ab CHF {{ site.data.reglages.tarifs.evenement_des }} für zwei Stunden</li>
     </ul>
     <p style="margin-top:2rem">
       <a class="btn btn-solid" href="/de/firmen-hochzeiten/">Offerte anfragen</a>
@@ -52,19 +52,19 @@ image: /assets/images/natacha-animation-1200.webp
       <div class="card">
         <h3>Ihre Anlässe</h3>
         <p>Firmenanlässe, Hochzeiten, Geburtstage. Eine elegante Animation, die Ihre Gäste zusammenbringt, statt sie zu zerstreuen.</p>
-        <p class="price">Ab CHF 650</p>
+        <p class="price">Ab CHF {{ site.data.reglages.tarifs.evenement_des }}</p>
         <a class="card-link" href="/de/events/">Formate ansehen →</a>
       </div>
       <div class="card">
         <h3>Beratungen auf Distanz</h3>
         <p>Per Videoanruf, WhatsApp oder schriftlich. Wo immer Sie sind, ohne Anfahrt und ohne Hausbesuch.</p>
-        <p class="price">Ab CHF 35</p>
+        <p class="price">Ab CHF {{ site.data.reglages.tarifs.lecture_ecrite }}</p>
         <a class="card-link" href="/de/beratungen/">Angebote ansehen →</a>
       </div>
       <div class="card">
         <h3>Tarot lernen</h3>
         <p>Privatunterricht per Videoanruf, vom ersten Schritt bis zum eigenständigen Lesen.</p>
-        <p class="price">Ab CHF 110</p>
+        <p class="price">Ab CHF {{ site.data.reglages.tarifs.cours_seance }}</p>
         <a class="card-link" href="/de/tarot-kurse/">Kurse ansehen →</a>
       </div>
     </div>

@@ -1,0 +1,19 @@
+# Réglages du site : tarifs affichés et horaires.
+# Se modifie depuis le tableau de bord (rubrique « Réglages »).
+# Les prix sont en francs suisses (CHF), sans l'unité.
+# Ils s'appliquent aux trois langues du site en même temps.
+#
+# ⚠ Le prix de la lecture écrite encaissé en ligne est celui du lien de
+# paiement Stripe : si tu le changes ici, change-le aussi dans Stripe.
+
+tarifs:
+  evenement_des: 650
+  evenement_tenue: 50
+  consultation_courte: 60
+  consultation: 100
+  bilan: 140
+  duo: 140
+  lecture_ecrite: 35
+  cours_seance: 110
+  cours_cycle: 380
+  formation_groupe: 190

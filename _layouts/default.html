@@ -7,7 +7,7 @@
 <script>document.documentElement.className+=" js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% if page.seo_title %}{{ page.seo_title }}{% else %}{{ page.title }} — {{ site.title }}{% endif %}</title>
-<meta name="description" content="{{ page.meta_desc | default: site.description | strip_newlines | strip }}">
+<meta name="description" content="{% capture desc_brute %}{{ page.meta_desc | default: site.description | strip_newlines | strip }}{% endcapture %}{% include prix.html texte=desc_brute %}">
 {%- if page.noindex %}
 <meta name="robots" content="noindex, follow">
 {%- endif %}
@@ -30,7 +30,7 @@
 <meta property="og:locale" content="{{ page.lang }}">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{% if page.seo_title %}{{ page.seo_title }}{% else %}{{ page.title }}{% endif %}">
-<meta property="og:description" content="{{ page.meta_desc | default: site.description | strip_newlines | strip }}">
+<meta property="og:description" content="{% capture desc_brute %}{{ page.meta_desc | default: site.description | strip_newlines | strip }}{% endcapture %}{% include prix.html texte=desc_brute %}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 {%- assign og = page.image %}
 {%- if page.illustration %}{% assign im = site.data.images[page.illustration] %}{% capture og %}/assets/images/{{ page.illustration }}-{{ im.w }}.webp{% endcapture %}{% endif %}

@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+permalink: /_headers
+---
+# En-têtes HTTP lus par Cloudflare.
+
+# Images et polices : elles ne changent jamais de nom, on les garde un an.
+/assets/images/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# CSS et JavaScript : un jour, pour que les nouveautés arrivent vite.
+/assets/css/*
+  Cache-Control: public, max-age=86400
+/assets/js/*
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

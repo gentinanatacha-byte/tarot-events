@@ -5,7 +5,7 @@ ref: evenementiel
 permalink: /evenementiel/
 title: "Animation tarot pour vos soirées"
 seo_title: "Animation tarot soirée et entreprise — Genève, Lausanne, arc lémanique"
-meta_desc: "Animation de tarot pour soirées privées et événements d'entreprise, de Genève à Lausanne. Formule 2 heures dès 650 CHF, tout compris. Réponse sous 24 heures."
+meta_desc: "Animation de tarot pour soirées privées et événements d'entreprise, de Genève à Lausanne. Formule 2 heures dès [[evenement_des]] CHF, tout compris. Réponse sous 24 heures."
 image: /assets/images/natacha-animation-1200.webp
 ---
 
@@ -30,7 +30,7 @@ image: /assets/images/natacha-animation-1200.webp
     <div style="margin-top:2.5rem">
       <div class="formule">
         <h3>Animation Découverte — 2 heures</h3>
-        <span class="tarif">dès 650 CHF</span>
+        <span class="tarif">dès {{ site.data.reglages.tarifs.evenement_des }} CHF</span>
         <p>Tout compris, déplacement inclus. Des mini-consultations de cinq à dix minutes qui circulent parmi vos invité·es. Le format idéal pour un cocktail, une soirée d'entreprise ou un anniversaire : chacun·e repart avec son moment, sans que la soirée s'arrête. Comptez douze à vingt-quatre personnes sur deux heures.</p>
       </div>
 
@@ -43,7 +43,7 @@ image: /assets/images/natacha-animation-1200.webp
       <div class="formule">
         <h3>Soirée à thème — durée à définir</h3>
         <span class="tarif">sur devis</span>
-        <p>Votre soirée a un univers — Halloween, Gatsby, vénitienne, bohème, cabaret. Vous installez le décor, je m'y fonds : tenue accordée à votre thème, ton et mise en scène ajustés à l'ambiance que vous avez créée. Option tenue accordée : 50 CHF.</p>
+        <p>Votre soirée a un univers — Halloween, Gatsby, vénitienne, bohème, cabaret. Vous installez le décor, je m'y fonds : tenue accordée à votre thème, ton et mise en scène ajustés à l'ambiance que vous avez créée. Option tenue accordée : {{ site.data.reglages.tarifs.evenement_tenue }} CHF.</p>
       </div>
     </div>
   </div>
@@ -118,7 +118,7 @@ image: /assets/images/natacha-animation-1200.webp
 
       <details>
         <summary>Et si notre soirée a un thème ?</summary>
-        <p>Soirée Gatsby, Halloween, bohème, cabaret, vénitienne… La tenue accordée à votre thème est une option à 50 CHF. Dites-moi l'univers de votre événement et je vous propose quelque chose. Le décor, lui, reste de votre côté.</p>
+        <p>Soirée Gatsby, Halloween, bohème, cabaret, vénitienne… La tenue accordée à votre thème est une option à {{ site.data.reglages.tarifs.evenement_tenue }} CHF. Dites-moi l'univers de votre événement et je vous propose quelque chose. Le décor, lui, reste de votre côté.</p>
       </details>
 
       <details>

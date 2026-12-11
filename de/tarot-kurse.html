@@ -5,7 +5,7 @@ ref: cours
 permalink: /de/tarot-kurse/
 title: "Das Tarot de Marseille lesen lernen"
 seo_title: "Tarot-de-Marseille-Kurse per Videoanruf"
-meta_desc: "Privatunterricht im Tarot de Marseille per Videoanruf, ab CHF 110 für 90 Minuten. Ausbildungstag in der Gruppe ab vier Personen, per Videoanruf oder bei Ihnen, rund um den Genfersee."
+meta_desc: "Privatunterricht im Tarot de Marseille per Videoanruf, ab CHF [[cours_seance]] für 90 Minuten. Ausbildungstag in der Gruppe ab vier Personen, per Videoanruf oder bei Ihnen, rund um den Genfersee."
 image: /assets/images/jeu-et-guide-1300.webp
 ---
 
@@ -24,13 +24,13 @@ image: /assets/images/jeu-et-guide-1300.webp
       <table class="tarifs">
         <thead><tr><th scope="col">Angebot</th><th scope="col">Dauer</th><th scope="col" class="num">Preis</th></tr></thead>
         <tbody>
-          <tr><td>Einzellektion, Videoanruf</td><td>90 Min.</td><td class="num">CHF 110</td></tr>
-          <tr><td>Zyklus von vier Lektionen</td><td>4 × 90 Min.</td><td class="num">CHF 380</td></tr>
-          <tr><td>Ganzer Ausbildungstag, in der Gruppe</td><td>1 Tag</td><td class="num">CHF 190 <span class="unite">pro Person</span></td></tr>
+          <tr><td>Einzellektion, Videoanruf</td><td>90 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.cours_seance }}</td></tr>
+          <tr><td>Zyklus von vier Lektionen</td><td>4 × 90 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.cours_cycle }}</td></tr>
+          <tr><td>Ganzer Ausbildungstag, in der Gruppe</td><td>1 Tag</td><td class="num">CHF {{ site.data.reglages.tarifs.formation_groupe }} <span class="unite">pro Person</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p style="margin-top:1.25rem">Der Zyklus entspricht CHF 95 pro Lektion. Es ist das Angebot, das ich empfehle: Tarot lesen lernt man nicht auf einmal — es wächst zwischen den Lektionen, durch Üben.</p>
+    <p style="margin-top:1.25rem">Der Zyklus entspricht CHF {{ site.data.reglages.tarifs.cours_cycle | divided_by: 4.0 | round }} pro Lektion. Es ist das Angebot, das ich empfehle: Tarot lesen lernt man nicht auf einmal — es wächst zwischen den Lektionen, durch Üben.</p>
 
     <hr class="rule">
 

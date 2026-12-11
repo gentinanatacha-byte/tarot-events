@@ -5,7 +5,7 @@ ref: accueil
 permalink: /
 title: "Animation tarot pour vos événements"
 seo_title: "Animation tarot pour événements — Genève & arc lémanique"
-meta_desc: "Animation de tarot pour vos soirées d'entreprise, mariages et événements privés, de Genève à Lausanne. Dès 650 CHF les deux heures. Consultations à distance également."
+meta_desc: "Animation de tarot pour vos soirées d'entreprise, mariages et événements privés, de Genève à Lausanne. Dès [[evenement_des]] CHF les deux heures. Consultations à distance également."
 image: /assets/images/natacha-animation-1200.webp
 ---
 
@@ -20,7 +20,7 @@ image: /assets/images/natacha-animation-1200.webp
     <ul class="badges">
       <li>Née à Genève</li>
       <li>Déplacement inclus de Genève à Lausanne</li>
-      <li>Dès 650 CHF les deux heures</li>
+      <li>Dès {{ site.data.reglages.tarifs.evenement_des }} CHF les deux heures</li>
     </ul>
     <p style="margin-top:2rem">
       <a class="btn btn-solid" href="/entreprises-mariages/">Demander un devis</a>
@@ -53,21 +53,21 @@ image: /assets/images/natacha-animation-1200.webp
       <div class="card">
         <h3>Vos événements</h3>
         <p>Soirées d'entreprise, mariages, anniversaires. Une animation élégante qui rassemble vos invité·es au lieu de les disperser.</p>
-        <p class="price">Dès 650 CHF</p>
+        <p class="price">Dès {{ site.data.reglages.tarifs.evenement_des }} CHF</p>
         <a class="card-link" href="/evenementiel/">Découvrir les formules →</a>
       </div>
 
       <div class="card">
         <h3>Consultations à distance</h3>
         <p>Par visio, WhatsApp ou par écrit. Où que vous soyez, sans vous déplacer et sans me recevoir chez vous.</p>
-        <p class="price">Dès 35 CHF</p>
+        <p class="price">Dès {{ site.data.reglages.tarifs.lecture_ecrite }} CHF</p>
         <a class="card-link" href="/consultations/">Voir les formules →</a>
       </div>
 
       <div class="card">
         <h3>Apprendre le tarot</h3>
         <p>Cours particuliers en visio, du premier pas à la lecture autonome. Pour débutant·e complet·ète comme pour pratique à affiner.</p>
-        <p class="price">Dès 110 CHF</p>
+        <p class="price">Dès {{ site.data.reglages.tarifs.cours_seance }} CHF</p>
         <a class="card-link" href="/cours-de-tarot/">Voir les cours →</a>
       </div>
 

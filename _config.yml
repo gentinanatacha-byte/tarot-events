@@ -87,6 +87,8 @@ defaults:
 
 include:
   - CNAME
+  # Fichier lu par Cloudflare (en-têtes HTTP).
+  - _headers
 
 exclude:
   - README.md
@@ -95,6 +97,7 @@ exclude:
   - vendor
   - node_modules
   - .gitignore
+  - wrangler.jsonc
   - "LISEZ-MOI*.md"
   - "A-LIRE*.md"
   # Sécurité : dossiers en double créés par une extraction de ZIP mal placée.

@@ -5,7 +5,7 @@ ref: consultations
 permalink: /de/beratungen/
 title: "Tarot-Beratungen auf Distanz"
 seo_title: "Tarot-Beratung auf Distanz — Videoanruf, WhatsApp oder schriftlich"
-meta_desc: "Beratungen mit dem Tarot de Marseille per Videoanruf, WhatsApp oder schriftlich. Von CHF 35 bis 140. In Genf geborene Tarot-Leserin, über zehn Jahre Praxis."
+meta_desc: "Beratungen mit dem Tarot de Marseille per Videoanruf, WhatsApp oder schriftlich. Von CHF [[lecture_ecrite]] bis [[bilan]]. In Genf geborene Tarot-Leserin, über zehn Jahre Praxis."
 image: /assets/images/natacha-consultation-1000.webp
 ---
 
@@ -28,10 +28,10 @@ image: /assets/images/natacha-consultation-1000.webp
             <td>Schriftliche Lesung — eine Frage, ausführliche Antwort innert 48 Std.<a class="lien-payer" href="/de/#tirage">{{ site.data.i18n.de.payer_item }}</a></td>
             <td>schriftlich</td><td class="num">CHF {{ site.tarifs.ecrit }}</td>
           </tr>
-          <tr><td>Kurzberatung — Videoanruf oder WhatsApp</td><td>30 Min.</td><td class="num">CHF 60</td></tr>
-          <tr><td>Beratung — Videoanruf oder WhatsApp</td><td>60 Min.</td><td class="num">CHF 100</td></tr>
-          <tr><td>Vertiefte Standortbestimmung</td><td>90 Min.</td><td class="num">CHF 140</td></tr>
-          <tr><td>Beratung zu zweit</td><td>60 Min.</td><td class="num">CHF 140</td></tr>
+          <tr><td>Kurzberatung — Videoanruf oder WhatsApp</td><td>30 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.consultation_courte }}</td></tr>
+          <tr><td>Beratung — Videoanruf oder WhatsApp</td><td>60 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.consultation }}</td></tr>
+          <tr><td>Vertiefte Standortbestimmung</td><td>90 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.bilan }}</td></tr>
+          <tr><td>Beratung zu zweit</td><td>60 Min.</td><td class="num">CHF {{ site.data.reglages.tarifs.duo }}</td></tr>
         </tbody>
       </table>
     </div>

@@ -5,7 +5,7 @@ ref: cours
 permalink: /en/tarot-lessons/
 title: "Learning to read the Tarot de Marseille"
 seo_title: "Tarot de Marseille lessons by video call — beginner to advanced"
-meta_desc: "Private Tarot de Marseille lessons by video call, from CHF 110 per 90 minutes. Group training day from four people, by video call or at your home, around Lake Geneva."
+meta_desc: "Private Tarot de Marseille lessons by video call, from CHF [[cours_seance]] per 90 minutes. Group training day from four people, by video call or at your home, around Lake Geneva."
 image: /assets/images/jeu-et-guide-1300.webp
 ---
 
@@ -24,13 +24,13 @@ image: /assets/images/jeu-et-guide-1300.webp
       <table class="tarifs">
         <thead><tr><th scope="col">Option</th><th scope="col">Length</th><th scope="col" class="num">Price</th></tr></thead>
         <tbody>
-          <tr><td>Single session, video call</td><td>90 min</td><td class="num">CHF 110</td></tr>
-          <tr><td>Cycle of four sessions</td><td>4 × 90 min</td><td class="num">CHF 380</td></tr>
-          <tr><td>Full training day, in a group</td><td>1 day</td><td class="num">CHF 190 <span class="unite">per person</span></td></tr>
+          <tr><td>Single session, video call</td><td>90 min</td><td class="num">CHF {{ site.data.reglages.tarifs.cours_seance }}</td></tr>
+          <tr><td>Cycle of four sessions</td><td>4 × 90 min</td><td class="num">CHF {{ site.data.reglages.tarifs.cours_cycle }}</td></tr>
+          <tr><td>Full training day, in a group</td><td>1 day</td><td class="num">CHF {{ site.data.reglages.tarifs.formation_groupe }} <span class="unite">per person</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p style="margin-top:1.25rem">The cycle works out at CHF 95 per session. It is the option I recommend: reading tarot is not learned in one go — it builds between sessions, through practice.</p>
+    <p style="margin-top:1.25rem">The cycle works out at CHF {{ site.data.reglages.tarifs.cours_cycle | divided_by: 4.0 | round }} per session. It is the option I recommend: reading tarot is not learned in one go — it builds between sessions, through practice.</p>
 
     <hr class="rule">
 

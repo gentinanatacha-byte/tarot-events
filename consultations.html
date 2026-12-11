@@ -5,7 +5,7 @@ ref: consultations
 permalink: /consultations/
 title: "Consultations de tarot à distance"
 seo_title: "Consultation de tarot à distance — visio, WhatsApp ou écrit"
-meta_desc: "Consultations de Tarot de Marseille par visio, WhatsApp ou par écrit. De 35 à 140 CHF. Tarologue née à Genève, plus de dix ans de pratique."
+meta_desc: "Consultations de Tarot de Marseille par visio, WhatsApp ou par écrit. De [[lecture_ecrite]] à [[bilan]] CHF. Tarologue née à Genève, plus de dix ans de pratique."
 image: /assets/images/natacha-consultation-1000.webp
 ---
 
@@ -30,10 +30,10 @@ image: /assets/images/natacha-consultation-1000.webp
             <td>Lecture écrite — une question, réponse détaillée sous 48 h<a class="lien-payer" href="/#tirage">{{ site.data.i18n.fr.payer_item }}</a></td>
             <td>écrit</td><td class="num">{{ site.tarifs.ecrit }} CHF</td>
           </tr>
-          <tr><td>Consultation courte — visio ou WhatsApp</td><td>30 min</td><td class="num">60 CHF</td></tr>
-          <tr><td>Consultation — visio ou WhatsApp</td><td>60 min</td><td class="num">100 CHF</td></tr>
-          <tr><td>Bilan approfondi</td><td>90 min</td><td class="num">140 CHF</td></tr>
-          <tr><td>Consultation en duo</td><td>60 min</td><td class="num">140 CHF</td></tr>
+          <tr><td>Consultation courte — visio ou WhatsApp</td><td>30 min</td><td class="num">{{ site.data.reglages.tarifs.consultation_courte }} CHF</td></tr>
+          <tr><td>Consultation — visio ou WhatsApp</td><td>60 min</td><td class="num">{{ site.data.reglages.tarifs.consultation }} CHF</td></tr>
+          <tr><td>Bilan approfondi</td><td>90 min</td><td class="num">{{ site.data.reglages.tarifs.bilan }} CHF</td></tr>
+          <tr><td>Consultation en duo</td><td>60 min</td><td class="num">{{ site.data.reglages.tarifs.duo }} CHF</td></tr>
         </tbody>
       </table>
     </div>

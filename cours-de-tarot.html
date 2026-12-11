@@ -5,7 +5,7 @@ ref: cours
 permalink: /cours-de-tarot/
 title: "Apprendre à lire le Tarot de Marseille"
 seo_title: "Cours de Tarot de Marseille en visio — tous niveaux"
-meta_desc: "Cours particuliers de Tarot de Marseille en visio, dès 110 CHF les 90 minutes. Journée de formation en groupe dès 4 personnes, en visio ou chez vous, dans toute la région lémanique."
+meta_desc: "Cours particuliers de Tarot de Marseille en visio, dès [[cours_seance]] CHF les 90 minutes. Journée de formation en groupe dès 4 personnes, en visio ou chez vous, dans toute la région lémanique."
 image: /assets/images/jeu-et-guide-1300.webp
 ---
 
@@ -26,13 +26,13 @@ image: /assets/images/jeu-et-guide-1300.webp
           <tr><th scope="col">Formule</th><th scope="col">Durée</th><th scope="col" class="num">Prix</th></tr>
         </thead>
         <tbody>
-          <tr><td>Séance individuelle, visio</td><td>90 min</td><td class="num">110 CHF</td></tr>
-          <tr><td>Cycle de quatre séances</td><td>4 × 90 min</td><td class="num">380 CHF</td></tr>
-          <tr><td>Journée de formation, en groupe</td><td>1 journée</td><td class="num">190 CHF <span class="unite">par personne</span></td></tr>
+          <tr><td>Séance individuelle, visio</td><td>90 min</td><td class="num">{{ site.data.reglages.tarifs.cours_seance }} CHF</td></tr>
+          <tr><td>Cycle de quatre séances</td><td>4 × 90 min</td><td class="num">{{ site.data.reglages.tarifs.cours_cycle }} CHF</td></tr>
+          <tr><td>Journée de formation, en groupe</td><td>1 journée</td><td class="num">{{ site.data.reglages.tarifs.formation_groupe }} CHF <span class="unite">par personne</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p style="margin-top:1.25rem">Le cycle revient à 95 CHF la séance. C'est la formule que je recommande : lire le tarot ne s'apprend pas en une fois, ça se construit entre les séances, en pratiquant.</p>
+    <p style="margin-top:1.25rem">Le cycle revient à {{ site.data.reglages.tarifs.cours_cycle | divided_by: 4.0 | round }} CHF la séance. C'est la formule que je recommande : lire le tarot ne s'apprend pas en une fois, ça se construit entre les séances, en pratiquant.</p>
 
     <hr class="rule">
 
