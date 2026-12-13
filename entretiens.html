@@ -1,0 +1,45 @@
+---
+layout: default
+lang: fr
+ref: blog-entretiens
+permalink: /blog/entretiens/
+title: "Entretiens avec Natacha Laure"
+seo_title: "Entretiens avec Natacha Laure, tarologue à Genève"
+meta_desc: "De vraies questions et les réponses de Natacha Laure, tarologue : son métier, les animations de tarot en événement et ce qui se passe autour de sa table."
+noindex: true # à retirer à la publication du premier entretien
+sitemap: false # à retirer à la publication du premier entretien
+---
+{%- assign entretiens = site.posts | where: "category", "Entretien avec Natacha Laure" %}
+<section>
+  <div class="wrap wrap-narrow">
+    <p class="eyebrow"><a href="/blog/">Le journal</a></p>
+    <h1>Entretiens avec Natacha Laure</h1>
+    <p class="lede">De vraies questions, et mes réponses avec mes mots : mon métier, les animations, et ce qui se passe vraiment autour de ma table.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    {%- if entretiens.size > 0 %}
+    <ul class="post-list">
+      {%- for post in entretiens %}
+      <li>
+        <article class="post-card">
+          {%- if post.illustration %}
+          <a class="post-vignette" href="{{ post.url }}" tabindex="-1" aria-hidden="true">
+            {% include img.html name=post.illustration alt="" sizes="(min-width: 980px) 30vw, 100vw" %}
+          </a>
+          {%- endif %}
+          <time datetime="{{ post.date | date_to_xmlschema }}">{% include date-fr.html d=post.date %}</time>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.chapo | default: post.excerpt | strip_html | truncatewords: 30 }}</p>
+          <a class="more" href="{{ post.url }}">Lire l'entretien →</a>
+        </article>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="muted">Le premier entretien arrive très bientôt. En attendant, <a href="/blog/">retrouvez tous mes articles</a>.</p>
+    {%- endif %}
+  </div>
+</section>

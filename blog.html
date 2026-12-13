@@ -14,6 +14,10 @@ image: /assets/images/tarot-marseille-1400.webp
     <p class="eyebrow">Le journal</p>
     <h1>Tarot, événements et guidance</h1>
     <p class="lede">Ce que j'aurais aimé lire avant de confier une animation à quelqu'un, et ce qu'on me demande le plus souvent avant une première consultation.</p>
+    {%- assign nb_entretiens = site.posts | where: "category", "Entretien avec Natacha Laure" | size %}
+    {%- if nb_entretiens > 0 %}
+    <p><a class="more" href="/blog/entretiens/">Lire mes entretiens →</a></p>
+    {%- endif %}
   </div>
 </section>
 
