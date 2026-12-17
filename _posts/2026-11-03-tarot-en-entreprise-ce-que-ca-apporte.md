@@ -63,7 +63,7 @@ Posez trois questions au prestataire que vous contactez :
 
 Si ces trois réponses sont claires, vous ne prenez pas de risque.
 
-Trois lectures pour aller plus loin, dans l'ordre où les questions se posent : [comment animer concrètement une soirée d'entreprise](/blog/animer-soiree-entreprise-geneve/), [que faire des collaborateur·ices qui n'y croient pas](/blog/invites-sceptiques-animation-tarot/), et [quel budget prévoir](/blog/budget-animation-evenement-suisse/). Le détail des formules est sur la page [Événementiel](/evenementiel/).
+Trois lectures pour aller plus loin, dans l'ordre où les questions se posent : [comment animer concrètement une soirée d'entreprise](/blog/animer-soiree-entreprise-geneve/), [que faire des collaborateur·ices qui n'y croient pas](/blog/invites-sceptiques-animation-tarot/), et [quel budget prévoir](/blog/budget-animation-evenement-suisse/). Le détail des formules est sur la page [Événementiel](/evenementiel/). Et si vous voulez la version vue de ma table, j'ai répondu à trois questions sur [ce qui se passe réellement pendant une animation en entreprise](/blog/entretien-natacha-laure-tarot-en-entreprise/).
 
 ---
 
