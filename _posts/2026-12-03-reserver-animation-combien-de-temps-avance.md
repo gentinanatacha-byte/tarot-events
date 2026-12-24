@@ -71,7 +71,7 @@ Cela arrive, et aucune volonté n'y change rien. Trois leviers restent ouverts.
 
 **Élargir le jour.** Un jeudi de décembre est bien plus accessible qu'un samedi, et pour une soirée d'entreprise la différence est souvent mineure du point de vue des participant·es. Les lundis et mardis restent disponibles bien plus tard que le reste de la semaine.
 
-**Élargir l'horaire.** Beaucoup de demandes se concentrent sur la même tranche de 19 h à 22 h. Une animation sur un déjeuner, un apéritif de fin d'après-midi ou la pause d'un séminaire se place beaucoup plus facilement.
+**Élargir l'horaire.** Beaucoup de demandes se concentrent sur la même tranche de 19 h à 22 h. Une animation sur un déjeuner, un apéritif de fin d'après-midi ou [la pause d'un séminaire](/blog/animation-seminaire-entreprise-pause/) se place beaucoup plus facilement.
 
 **Raccourcir et accepter le format court.** Deux heures en tirage court reste une vraie animation, et c'est celle qui reçoit le plus de monde.
 

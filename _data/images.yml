@@ -146,3 +146,13 @@ entretien-tarot-entreprise:
   w: 1000
   h: 667
   widths: [480, 768, 1000]
+
+# Visuels blog ajoutés le 24.12.2026
+seminaire-pause-apresmidi:
+  w: 1000
+  h: 667
+  widths: [480, 768, 1000]
+seminaire-coin-lecture:
+  w: 1000
+  h: 667
+  widths: [480, 768, 1000]
