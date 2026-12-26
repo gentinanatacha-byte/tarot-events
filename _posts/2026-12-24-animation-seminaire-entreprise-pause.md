@@ -41,13 +41,15 @@ Le raisonnement est le même que pour [les trois creux d'une journée de mariage
 
 **L'intervention extérieure.** Elle change le registre, et c'est son intérêt. Attention toutefois à une erreur fréquente : un spectacle en plénière remet tout le monde assis, face à l'avant, dans la posture exacte dont on cherchait à les sortir. Ce qui fonctionne dans ce créneau, c'est ce qui se vit **debout, en petits groupes et sans obligation d'y aller**.
 
-## Combien de temps doit durer la vraie coupure
+## Bloquez une fenêtre, pas un intervalle
 
-C'est la question que personne ne pose, et elle vaut mieux que la pause de dix minutes réflexe.
+C'est la question que personne ne pose au moment de bâtir le programme, et c'est pourtant celle qui décide de tout : **combien de temps l'animation occupe-t-elle sur la feuille de route ?**
 
-Une synthèse de vingt-deux études sur les micro-pauses — celles de dix minutes ou moins — trouve un effet net et constant sur deux choses : **on se sent plus en forme et moins fatigué.** Sur la performance réelle qui suit, en revanche, l'effet n'est pas significatif, et les auteurs eux-mêmes soulignent que les travaux disponibles restent hétérogènes. Un point ressort tout de même : plus la pause est longue, plus le gain de performance mesuré augmente.
+Le réflexe habituel est la pause de dix minutes entre deux blocs, et elle a un défaut structurel : personne ne s'assoit. Les gens restent debout là où ils étaient, l'œil sur l'horloge. Une animation en accès libre demande l'inverse — pouvoir venir, repartir, revenir, et s'asseoir sans avoir l'impression de faire attendre le programme.
 
-Traduit en programme : **dix minutes suffisent à faire du bien, pas à faire repartir une salle.** Si vous voulez que l'après-midi serve à quelque chose, prévoyez une vraie coupure de quarante-cinq minutes à une heure trente, et acceptez qu'elle figure au programme comme un vrai moment — pas comme un intervalle entre deux blocs.
+La règle pratique est simple : **un créneau trop court ne laisse passer presque personne**, et la file qui se forme devient elle-même le sujet de la pause. Ce qui fonctionne, c'est une fenêtre franche, annoncée au programme, pendant laquelle l'animation tourne en continu tandis que les autres discutent.
+
+Autre avantage, sous-estimé : une fenêtre large absorbe les retards. Un atelier qui déborde ne détruit pas une animation en accès libre ; il détruirait un créneau calé au cordeau.
 
 ## Le tarot sur un creux de séminaire, concrètement
 
