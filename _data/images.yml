@@ -156,3 +156,7 @@ seminaire-coin-lecture:
   w: 1000
   h: 667
   widths: [480, 768, 1000]
+entretien-coulisses-animation:
+  w: 1000
+  h: 667
+  widths: [480, 768, 1000]
