@@ -95,7 +95,7 @@
     Répondre honnêtement, y compris sur les cas où ça ne convient pas
     (groupe très alcoolisé, format trop court). Attention au cadrage :
     ne pas genrer au féminin par défaut malgré l'intitulé de la requête.
-  statut: a_ecrire
+  statut: ecrit
 
 - slug: animation-exterieur-ce-quil-faut-prevoir
   titre: "Animation en extérieur : ce qu'il faut prévoir avant de dire oui"

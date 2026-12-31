@@ -160,3 +160,9 @@ entretien-coulisses-animation:
   w: 1000
   h: 667
   widths: [480, 768, 1000]
+
+# Visuel blog ajouté le 31.12.2026
+evjf-coin-tarot:
+  w: 1000
+  h: 667
+  widths: [480, 768, 1000]
