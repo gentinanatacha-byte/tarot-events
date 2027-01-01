@@ -2,7 +2,7 @@
 title: "Animer une soirée d'entreprise à Genève : les animations qui créent vraiment du lien"
 chapo: "Le buffet est bon, la salle est belle, et pourtant les gens restent par petits groupes de service. Voilà pourquoi, et ce qui change la donne."
 seo_title: "Animer une soirée d'entreprise à Genève : les animations qui marchent"
-meta_desc: "Soirée de fin d'année, séminaire, afterwork à Genève : pourquoi la plupart des animations ne créent aucun lien, et les trois critères d'une animation qui fonctionne vraiment."
+meta_desc: "Soirée de fin d'année, séminaire, afterwork à Genève : pourquoi la plupart des animations ne créent aucun lien, et les trois critères qui changent cela."
 date: 2026-11-05
 lang: fr
 illustration: "soiree-gala"
